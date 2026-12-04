@@ -1,0 +1,10 @@
+{
+  "cannon_fire": {
+    "subtitle": "subtitles.doomcannon.cannon_fire",
+    "sounds": [ "doomcannon:cannon_fire" ]
+  },
+  "cannon_shoot": {
+    "subtitle": "subtitles.doomcannon.cannon_shoot",
+    "sounds": [ "doomcannon:cannon_shoot" ]
+  }
+}
