@@ -150,11 +150,15 @@ Writing Output: /workspaces/doomcannon/build/reobfJar/output.jar
   assets/doomcannon/geo/doom_cannon4.geo.json
   assets/doomcannon/lang/
   assets/doomcannon/lang/ru_ru.json
+  assets/doomcannon/models/
+  assets/doomcannon/models/item/
+  assets/doomcannon/models/item/doom_cannon.json
   assets/doomcannon/sounds.json
   assets/doomcannon/sounds/
   assets/doomcannon/sounds/cannon_fire.ogg
   assets/doomcannon/sounds/cannon_shoot.ogg
   assets/doomcannon/textures/
+  assets/doomcannon/textures/doom_cannon_texture.png
   assets/doomcannon/textures/item/
   assets/doomcannon/textures/item/doom_cannon_texture.png
   com/
